@@ -1,28 +1,44 @@
 # CLAUDE.md
 
-This file provides guidance for AI assistants working with the Skiinstruktor2026 repository.
+Richtlinien fuer AI-Assistenten im Skiinstruktor2026-Repository.
 
-## Project Overview
+## Projektuebersicht
 
-Skiinstruktor2026 is a new project currently in its initial setup phase. No source code, build system, or dependencies have been configured yet.
+**Ski Instruktor 2026 - Semester 2**: Lernplattform fuer die theoretischen Inhalte der oesterreichischen Ski-Instruktor-Ausbildung. Das Repository sammelt Theoriematerialien, Zusammenfassungen und Pruefungsvorbereitungen.
 
-## Repository Structure
+Dies ist ein reines Dokumentations-/Lernprojekt - kein Softwareprojekt mit Build-System oder Abhaengigkeiten.
+
+## Repository-Struktur
 
 ```
 Skiinstruktor2026/
-├── CLAUDE.md          # AI assistant guidance (this file)
-└── .git/              # Git metadata
+├── theorie/                          # Theoretische Inhalte nach Themengebieten
+│   ├── 01-alpiner-skilauf/           # Skitechnik & Theorie
+│   ├── 02-biomechanik/              # Biomechanik im Skisport
+│   ├── 03-methodik-didaktik/        # Unterrichtsmethodik & Didaktik
+│   ├── 04-trainingslehre/           # Trainingslehre & Kondition
+│   ├── 05-sicherheit-recht/         # Sicherheit, Recht & Pistenregeln
+│   ├── 06-schneekunde/              # Schnee- & Lawinenkunde
+│   ├── 07-ernaehrung-sportmedizin/  # Ernaehrung & Sportmedizin
+│   └── 08-ausruestung/             # Ausruestung & Material
+├── pruefungsvorbereitung/           # Pruefungsfragen & Zusammenfassungen
+├── materialien/                     # Zusaetzliche Materialien (PDFs, Bilder)
+├── CLAUDE.md                        # AI-Assistenz-Richtlinien (diese Datei)
+└── README.md                        # Projektbeschreibung
 ```
 
-## Development Setup
+## Konventionen
 
-No build system or dependency manager has been configured yet. Update this section once the project stack is chosen.
+- **Sprache**: Inhalte auf Deutsch. Umlaute in Dateinamen vermeiden (ae, oe, ue statt Umlaute).
+- **Dateinamen**: Kleinbuchstaben, Bindestriche als Trennzeichen (z.B. `alpiner-skilauf-zusammenfassung.md`).
+- **Themenordner**: Nummeriert (01-08) fuer konsistente Sortierung.
+- **Zusammenfassungen**: Als Markdown-Dateien (.md) im jeweiligen Themenordner ablegen.
+- **Commit-Messages**: Klar und beschreibend, koennen auf Deutsch oder Englisch sein.
 
-## Commands
+## Aufgaben fuer AI-Assistenten
 
-No build, test, or lint commands are available yet. Update this section as tooling is added.
-
-## Conventions
-
-- Commit messages should be clear and descriptive.
-- Keep this CLAUDE.md file updated as the project evolves: add build commands, test instructions, code style rules, and architectural decisions as they are established.
+- Beim Hinzufuegen neuer Theoriematerialien: In den passenden Themenordner einordnen.
+- Zusammenfassungen als gut strukturierte Markdown-Dateien erstellen.
+- Pruefungsfragen im Ordner `pruefungsvorbereitung/` ablegen.
+- Bei neuen Themengebieten: Neuen nummerierten Ordner anlegen und diese Datei aktualisieren.
+- Fachlich korrekte Terminologie der oesterreichischen Skilehrausbildung verwenden.
